@@ -28,6 +28,7 @@ Sharing my Leetcode solutions here...
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1872-stone-game-viii) |
 | [1994-the-number-of-good-subsets](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1994-the-number-of-good-subsets) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -451,6 +452,7 @@ Sharing my Leetcode solutions here...
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1927-sum-game](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1927-sum-game) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -517,6 +519,7 @@ Sharing my Leetcode solutions here...
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1927-sum-game](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1927-sum-game) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
