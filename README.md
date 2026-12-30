@@ -113,6 +113,7 @@ Sharing my Leetcode solutions here...
 | [1992-find-all-groups-of-farmland](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [1994-the-number-of-good-subsets](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1994-the-number-of-good-subsets) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -197,6 +198,7 @@ Sharing my Leetcode solutions here...
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1994-the-number-of-good-subsets](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1994-the-number-of-good-subsets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2262-total-appeal-of-a-string](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -333,6 +335,7 @@ Sharing my Leetcode solutions here...
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [1994-the-number-of-good-subsets](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1994-the-number-of-good-subsets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -562,6 +565,7 @@ Sharing my Leetcode solutions here...
 | [1927-sum-game](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Raunaks1/Leetcode-Problems-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
